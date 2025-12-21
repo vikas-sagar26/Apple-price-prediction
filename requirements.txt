@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+yfinance
+statsmodels
+pmdarima 
+pickle
+streamlit
+timedelta
